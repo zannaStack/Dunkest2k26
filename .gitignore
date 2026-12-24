@@ -5,6 +5,7 @@ web/node_modules/
 # Vite build output
 web/dist/
 web/.vite/
+.vscode/
 
 # Python cache
 __pycache__/

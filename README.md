@@ -1,63 +1,37 @@
-# 🏀 Dunkest 2k26 - Live Auction & Roster Manager
+# Dunkest 2k26
 
-> Web application reattiva in React e Vite per la gestione strategica e il coordinamento in tempo reale delle aste del fantabasket Dunkest.
+Web app in React e Vite per gestire dal vivo un'asta di fantabasket Dunkest, tenendo sotto controllo crediti, vincoli di ruolo e budget degli avversari.
 
----
+## Perché l'ho fatta
 
-## 🎯 Panoramica del Progetto
+Durante un'asta live è facile sbagliare i conti: capire qual è la puntata massima sicura, rispettare gli slot tra Guardie, Ali e Centri e tenere d'occhio quanto possono ancora spendere gli altri partecipanti. Questa app raccoglie tutto in una sola schermata.
 
-Gestire un'asta di fantabasket dal vivo con il regolamento ufficiale Dunkest comporta calcoli complessi ad ogni rilancio:
-- Verificare i crediti residui e la **Puntata Massima Sicura** (garantendo crediti sufficienti per completare il roster obbligatorio a 1 credito);
-- Rispettare i vincoli di ruolo (Guardie, Ali, Centri, Coach);
-- Monitorare il budget residuo degli avversari per prevedere i rilanci concorrenti;
-- Consultare rapidamente statistiche, ruoli e fasce di quotazione dei giocatori.
+## Cosa fa
 
-**Dunkest 2k26** centralizza tutti questi aspetti in un'unica interfaccia ad alta usabilità.
+- **Gestione asta:** assegna i giocatori in tempo reale e aggiorna automaticamente i budget di tutte le squadre.
+- **Roster e vincoli:** mostra titolari, panchina e tribuna, impedendo acquisti che violano i limiti di ruolo.
+- **Monitoraggio avversari:** calcola il max bid residuo degli altri partecipanti.
+- **Filtri e ricerca:** filtra per nome, squadra, ruolo e stato (disponibile, mio, preso da altri).
+- **Salvataggio locale:** salva lo stato dell'asta in localStorage per conservarlo dopo un ricaricamento della pagina.
 
----
+## Stack
 
-## 🚀 Funzionalità Principali
+- React 18 e Vite
+- Stato gestito tramite custom hook (`useDunkestApp`)
+- CSS separato per componente
 
-- **Pannello Asta in Tempo Reale**: Assegnazione istantanea dei giocatori con ricalcolo immediato dei budget di tutti i partecipanti.
-- **Roster & Vincoli di Ruolo**: Visualizzazione dinamica del proprio quintetto e panchina con blocco automatico di acquisti incompatibili.
-- **Analisi Avversari**: Monitoraggio in tempo reale del "Max Bid" di ciascun avversario, per capire subito chi ha il potere economico di rilanciare.
-- **Ricerca & Filtri Avanzati**: Filtraggio multi-criterio per nome, squadra NBA/LBA, ruolo e stato di assegnazione (disponibile, mio, altrui).
-- **Persistenza Stato con LocalStorage**: Ripristino automatico dell'asta anche in caso di ricaricamento o chiusura accidentale del browser.
+## Avvio in locale
 
----
+Richiede Node.js 18 o superiore.
 
-## 🛠️ Stack Tecnologico
-
-- **Framework**: React 18+ (con Vite per bundle super veloci e Hot Module Replacement)
-- **Gestione dello Stato**: Custom Hook architetturale (`useDunkestApp`) con flusso dati reattivo
-- **Styling**: CSS modulare ad alto contrasto con animazioni fluide
-- **Build Tool**: Vite
-
----
-
-## 💻 Come Avviare l'Applicazione
-
-### Prerequisiti
-- [Node.js](https://nodejs.org/) (versione 18 o superiore)
-- npm o yarn
-
-### Installazione ed Esecuzione
 ```bash
-# Entra nella cartella della web app
 cd web
-
-# Installa le dipendenze
 npm install
-
-# Avvia il server di sviluppo
 npm run dev
 ```
-L'applicazione sarà accessibile all'indirizzo locale indicato da Vite (di solito `http://localhost:5173`).
 
----
+L'app parte di default su http://localhost:5173.
 
-## 👤 Autore
-**Fabio Zanetti**  
-Studente di Ingegneria Informatica @ Università di Bologna  
-- Portfolio: [fabiozanetti.it](https://fabiozanetti-it.vercel.app)  
-- GitHub: [@zannaStack](https://github.com/zannaStack)
+## Autore
+
+Fabio Zanetti — [fabiozanetti.it](https://fabiozanetti.it) · [GitHub](https://github.com/zannaStack)
